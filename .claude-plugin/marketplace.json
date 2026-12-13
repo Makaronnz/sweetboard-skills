@@ -1,0 +1,13 @@
+{
+  "name": "sweetboard",
+  "description": "SweetBoard for AI agents: the SweetBoard MCP server and skills for working with your boards.",
+  "owner": { "name": "SweetBoard", "url": "https://sweetboard.app/" },
+  "plugins": [
+    {
+      "name": "sweetboard",
+      "source": "./plugins/sweetboard",
+      "description": "Read and organise your SweetBoard boards from your AI app: turn notes into boards, save what a conversation worked out, build research boards and tidy up.",
+      "version": "1.0.0"
+    }
+  ]
+}

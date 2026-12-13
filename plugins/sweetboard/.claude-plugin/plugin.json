@@ -1,0 +1,25 @@
+{
+  "name": "sweetboard",
+  "version": "1.0.0",
+  "description": "Read and organise your SweetBoard boards from your AI app: turn notes into boards, save what a conversation worked out, build research boards and tidy up.",
+  "author": {
+    "name": "SweetBoard",
+    "url": "https://sweetboard.app/"
+  },
+  "homepage": "https://sweetboard.app/docs/ai-tools",
+  "repository": "https://github.com/Makaronnz/sweetboard-skills",
+  "license": "MIT",
+  "keywords": [
+    "sweetboard",
+    "boards",
+    "notes",
+    "whiteboard",
+    "mcp",
+    "productivity"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://sweetboard.app/docs/ai-tools",
+  "supportUrl": "https://sweetboard.app/docs/faq",
+  "privacyPolicyUrl": "https://sweetboard.app/privacy",
+  "termsOfServiceUrl": "https://sweetboard.app/terms"
+}
