@@ -1,6 +1,7 @@
 {
   "name": "sweetboard",
-  "version": "1.0.3",
+  "displayName": "SweetBoard",
+  "version": "1.0.4",
   "description": "Read and organise your SweetBoard boards from your AI app: turn notes into boards, save what a conversation worked out, build research boards and tidy up.",
   "author": {
     "name": "SweetBoard",
