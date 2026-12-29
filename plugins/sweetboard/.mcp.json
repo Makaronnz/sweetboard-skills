@@ -2,7 +2,7 @@
   "mcpServers": {
     "sweetboard": {
       "type": "http",
-      "url": "https://lwpciroaysvfuonjyayx.supabase.co/functions/v1/mcp"
+      "url": "https://mcp.sweetboard.app"
     }
   }
 }

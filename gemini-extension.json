@@ -1,10 +1,10 @@
 {
   "name": "sweetboard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read and organise your SweetBoard boards from your AI app: turn notes into boards, save what a conversation worked out, build research boards and tidy up.",
   "mcpServers": {
     "sweetboard": {
-      "httpUrl": "https://lwpciroaysvfuonjyayx.supabase.co/functions/v1/mcp"
+      "httpUrl": "https://mcp.sweetboard.app"
     }
   }
 }

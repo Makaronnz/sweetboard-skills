@@ -4,7 +4,7 @@
 
 This repository connects your AI app to your boards. It holds:
 
-- the **SweetBoard MCP server** (`https://lwpciroaysvfuonjyayx.supabase.co/functions/v1/mcp`), which reads and changes your own boards after you sign in with your SweetBoard account;
+- the **SweetBoard MCP server** (`https://mcp.sweetboard.app`), which reads and changes your own boards after you sign in with your SweetBoard account;
 - four **skills**, the workflows that make the tools useful:
 
 | Skill | What it does |
